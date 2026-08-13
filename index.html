@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Privacy Policy for Tintsnap, an offline color reaction game with timed, survival, and speed modes.">
+<title>Tintsnap — Privacy Policy</title>
+
+<style>
+:root{
+  --bg:#eef0f4;--paper:#fff;--ink:#242831;--muted:#6d737d;
+  --dark:#11141b;--dark2:#1b202b;--line:#dce0e6;
+  --red:#e95d62;--blue:#4f88db;--green:#5ba879;
+  --yellow:#e5b84e;--violet:#8b70d0;--cyan:#55b8c7;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+.page{width:min(96%,1060px);margin:28px auto;background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 24px 64px rgba(30,36,48,.16)}
+.top{display:flex;justify-content:space-between;gap:14px;padding:14px 22px;background:#0b0d12;color:#abb1bd;font-size:12px}
+
+.hero{display:grid;grid-template-columns:.85fr 1.15fr;min-height:520px}
+.copy{padding:50px 42px;background:linear-gradient(145deg,#222733,#10131a);color:#fff;display:flex;flex-direction:column;justify-content:center}
+.tag{width:max-content;padding:7px 12px;border-radius:999px;background:linear-gradient(90deg,var(--red),var(--violet),var(--blue));font-size:12px;font-weight:bold;letter-spacing:1px}
+h1{margin:17px 0;font:700 clamp(50px,8vw,78px)/.95 Georgia,serif}
+.copy p{color:#cbd0d9;font-size:17px}
+.note{margin-top:18px;padding:15px 16px;background:rgba(255,255,255,.05);border-left:4px solid var(--cyan)}
+
+.console{position:relative;min-height:520px;padding:25px;background:
+radial-gradient(circle at 50% 40%,rgba(139,112,208,.12),transparent 35%),
+linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),
+linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px),
+#181c25;background-size:auto,28px 28px,28px 28px,auto}
+
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.stats div{padding:10px;text-align:center;background:#0f131a;color:#fff;border:1px solid #333946;border-radius:8px}
+.stats strong{display:block;font-size:17px}.stats span{font-size:10px;color:#9199a7}
+
+.challenge{position:absolute;left:50%;top:47%;transform:translate(-50%,-50%);width:72%;text-align:center}
+.timer{width:210px;height:210px;margin:auto;border-radius:50%;display:grid;place-items:center;
+background:conic-gradient(var(--red) 0 66%,#303644 66% 100%);padding:12px;box-shadow:0 0 35px rgba(233,93,98,.12)}
+.timer-in{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#171b24;border-radius:50%}
+.word{font:900 clamp(38px,6vw,64px)/1 Arial,sans-serif;color:var(--blue);letter-spacing:3px}
+.timer-in small{margin-top:10px;color:#8f97a4;font-size:10px}
+.prompt{margin-top:18px;color:#d4dae2;font-size:13px}
+
+.answers{position:absolute;left:24px;right:24px;bottom:26px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.answer{padding:18px;text-align:center;border-radius:12px;color:#fff;font-weight:bold;letter-spacing:1px}
+.yes{background:linear-gradient(145deg,#4d9f70,#356c4c)}
+.no{background:linear-gradient(145deg,#e16467,#a74348)}
+
+.modes{display:grid;grid-template-columns:repeat(4,1fr);background:#12151c;color:#fff}
+.modes div{padding:17px 10px;text-align:center;border-right:1px solid #2e3340}
+.modes strong{display:block;font-size:13px}.modes span{font-size:11px;color:#969eab}
+
+main{padding:40px;background:#f6f7f9}
+.intro{padding:22px;background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:26px}
+
+.report{display:grid;gap:14px}
+.row{display:grid;grid-template-columns:120px 1fr;background:#fff;border:1px solid var(--line);border-radius:13px;overflow:hidden}
+.code{display:flex;align-items:center;justify-content:center;flex-direction:column;padding:18px;background:#202530;color:#fff}
+.code strong{font:700 15px "Courier New",monospace}.code span{font-size:9px;color:#aab2bf}
+.row:nth-child(5n+2) .code{background:#814a4d}
+.row:nth-child(5n+3) .code{background:#3f668d}
+.row:nth-child(5n+4) .code{background:#4c7559}
+.row:nth-child(5n) .code{background:#68568d}
+.body{padding:20px 23px}
+.body h2{margin:0 0 8px;font:700 22px Georgia,serif}
+.body p{margin:7px 0;color:var(--muted)}
+
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:13px}
+.item{padding:11px;background:#f6f7f9;border:1px solid var(--line);border-radius:8px}
+.local{margin-top:13px;padding:13px 15px;background:#edf6ef;border-left:4px solid var(--green);border-radius:8px}
+.color{margin-top:13px;padding:13px 15px;background:#f5effa;border-left:4px solid var(--violet);border-radius:8px}
+.contact{margin-top:13px;padding:17px;background:#181c24;color:#fff;text-align:center;border-radius:9px}
+.contact a{color:#a7c5ee;text-decoration:none;font-weight:bold}
+
+.end{margin-top:26px;padding:30px;text-align:center;background:linear-gradient(145deg,#222733,#11141b);color:#fff;border-radius:15px}
+.end strong{font:700 22px Georgia,serif}.end p{color:#adb4bf}
+footer{display:flex;justify-content:space-between;gap:14px;padding:21px 24px;background:#0b0d12;color:#969da8;font-size:12px}
+
+@media(max-width:820px){
+  .hero{grid-template-columns:1fr}.modes{grid-template-columns:1fr 1fr}
+  .grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:540px){
+  .top,footer{flex-direction:column}.modes,.grid,.stats{grid-template-columns:1fr}
+  .copy{padding:38px 22px}main{padding:24px 18px}
+  .row{grid-template-columns:1fr}.code{min-height:62px}
+  .console{min-height:620px}.challenge{width:88%}
+}
+</style>
+</head>
+
+<body>
+<div class="page">
+
+<div class="top">
+  <span>TINTSNAP / PRIVACY POLICY</span>
+  <span>Offline reaction game • Local performance</span>
+</div>
+
+<section class="hero">
+
+  <div class="copy">
+    <span class="tag">Privacy Policy</span>
+    <h1>Tintsnap</h1>
+    <p>A fast offline reaction game built around color-word conflicts, split-second YES/NO decisions, shrinking timers, and personal speed records.</p>
+    <div class="note">No account. No connection. No ads. Scores, accuracy, reaction speed, and settings stay on your device.</div>
+  </div>
+
+  <div class="console">
+
+    <div class="stats">
+      <div><strong>94%</strong><span>ACCURACY</span></div>
+      <div><strong>382 ms</strong><span>AVG RESPONSE</span></div>
+      <div><strong>27</strong><span>STREAK</span></div>
+    </div>
+
+    <div class="challenge">
+      <div class="timer">
+        <div class="timer-in">
+          <div class="word">RED</div>
+          <small>INK COLOR: BLUE</small>
+        </div>
+      </div>
+      <div class="prompt">Does the word match the displayed color?</div>
+    </div>
+
+    <div class="answers">
+      <div class="answer yes">YES</div>
+      <div class="answer no">NO</div>
+    </div>
+
+  </div>
+
+</section>
+
+<div class="modes">
+  <div><strong>Timed</strong><span>60-second score chase</span></div>
+  <div><strong>Survival</strong><span>One mistake ends the run</span></div>
+  <div><strong>Speed Ladder</strong><span>Timer keeps shrinking</span></div>
+  <div><strong>Word Mode</strong><span>Color-blind-friendly play</span></div>
+</div>
+
+<main>
+
+<section class="intro">
+  <strong>Privacy designed for local reaction training.</strong>
+  <p>Tintsnap processes stimulus state, answers, reaction timing, accuracy, streaks, mode progress, and local preferences only as needed to provide the game experience.</p>
+</section>
+
+<div class="report">
+
+<section class="row">
+  <div class="code"><strong>TEST-01</strong><span>OVERVIEW</span></div>
+  <div class="body">
+    <h2>About Tintsnap</h2>
+    <p>Tintsnap is an offline reaction game where players quickly decide whether a displayed word and its visual color satisfy the current prompt.</p>
+    <p>The game includes timed, survival, speed-ladder, and accessibility-focused word modes.</p>
+  </div>
+</section>
+
+<section class="row">
+  <div class="code"><strong>TEST-02</strong><span>PRIVACY</span></div>
+  <div class="body">
+    <h2>Personal Information</h2>
+    <p>Tintsnap does not require a name, email address, phone number, password, payment information, contacts, precise location, or other personal profile information for core gameplay.</p>
+  </div>
+</section>
+
+<section class="row">
+  <div class="code"><strong>TEST-03</strong><span>STIMULUS</span></div>
+  <div class="body">
+    <h2>Color and Word Stimuli</h2>
+    <p>Each round may display a word, a visual color, and a match condition. Tintsnap processes these values locally to determine the correct response.</p>
+
+    <div class="grid">
+      <div class="item"><strong>Displayed Word</strong><br>Current text prompt</div>
+      <div class="item"><strong>Visual Color</strong><br>Current ink or display color</div>
+      <div class="item"><strong>Correct Answer</strong><br>YES or NO</div>
+    </div>
+  </div>
+</section>
+
+<section class="row">
+  <div class="code"><strong>YES/NO</strong><span>INPUT</span></div>
+  <div class="body">
+    <h2>Decision Input</h2>
+    <p>Tintsnap processes taps on the YES and NO controls to determine whether the player's decision was correct.</p>
+    <p>These taps are ordinary gameplay input and are not used to identify the user.</p>
+  </div>
+</section>
+
+<section class="row">
+  <div class="code"><strong>TIME</strong><span>REACTION</span></div>
+  <div class="body">
+    <h2>Reaction Time</h2>
+    <p>The game may measure the time between presenting a stimulus and receiving the player's answer.</p>
+    <p>This allows Tintsnap to calculate average decision speed and other local performance statistics.</p>
+    <div class="local">Reaction-time measurements remain part of local gameplay statistics.</div>
+  </div>
+</section>
+
+<section class="row">
+  <div class="code"><strong>ACC</strong><span>ACCURACY</span></div>
+  <div class="body">
+    <h2>Accuracy</h2>
+    <p>Tintsnap may compare correct and incorrect answers to calculate a local accuracy percentage for a session or mode.</p>
+  </div>
+</section>
+
+<section class="row">
+  <div class="code"><strong>60S</strong><span>TIMED MODE</span></div>
+  <div class="body">
+    <h2>Timed Mode</h2>
+    <p>Timed mode may give the player a fixed session, such as sixty seconds, and count how many correct decisions are made before the session ends.</p>
+  </div>
+</section>
+
+<section class="row">
+  <div class="code"><strong>1X</strong><span>SURVIVAL</span></div>
+  <div class="body">
+    <h2>Survival Mode</h2>
+    <p>In survival mode, a wrong answer or supported failure condition may end the current run immediately.</p>
+    <p>The game may locally save the best survival result.</p>
+  </div>
+</section>
+
+<section class="row">
+  <div class="code"><strong>FAST</strong><span>SPEED LADDER</span></div>
+  <div class="body">
+    <h2>Speed Ladder</h2>
+    <p>Speed-ladder mode may reduce the available response time as the player continues answering correctly.</p>
+    <p>The timer progression is calculated locally.</p>
+  </div>
+</section>
+
+<section class="row">
+  <div class="code"><strong>MISS</strong><span>FAILURE</span></div>
+  <div class="body">
+    <h2>Wrong Answers and Timeouts</h2>
+    <p>A wrong answer or failure to respond before the timer expires may reduce the score, reset a streak, or end the run depending on the selected mode.</p>
+  </div>
+</section>
+
+<section class="row">
+  <div class="code"><strong>BEST</strong><span>RECORDS</span></div>
+  <div class="body">
+    <h2>Local Best Results</h2>
+    <p>Tintsnap may save separate personal bests for timed mode, survival mode, speed ladder, or other supported modes.</p>
+    <p>These records are not submitted to a public online leaderboard.</p>
+  </div>
+</section>
+
+<section class="row">
+  <div class="code"><strong>CB</strong><span>ACCESSIBILITY</span></div>
+  <div class="body">
+    <h2>Color-Blind-Friendly Word Mode</h2>
+    <p>Tintsnap may provide a mode designed to reduce dependence on distinguishing similar visual colors.</p>
+    <div class="color">Accessibility mode settings are local preferences and are not used to infer medical or health information.</div>
+  </div>
+</section>
+
+<section class="row">
+  <div class="code"><strong>SAVE</strong><span>STORAGE</span></div>
+  <div class="body">
+    <h2>Local Storage</h2>
+    <p>Tintsnap may store basic progress and preferences on the device.</p>
+
+    <div class="grid">
+      <div class="item"><strong>Mode Bests</strong><br>Personal records</div>
+      <div class="item"><strong>Accuracy</strong><br>Local statistics</div>
+      <div class="item"><strong>Reaction Speed</strong><br>Average response</div>
+      <div class="item"><strong>Accessibility</strong><br>Word-mode preference</div>
+      <div class="item"><strong>Sound</strong><br>Local preference</div>
+      <div class="item"><strong>Visuals</strong><br>Local preference</div>
+    </div>
+  </div>
+</section>
+
+<section class="row">
+  <div class="code"><strong>OFF</strong><span>NETWORK</span></div>
+  <div class="body">
+    <h2>Offline Operation</h2>
+    <p>Stimulus generation, reaction timing, scoring, accuracy calculation, game modes, and local records are designed to work without an internet connection.</p>
+  </div>
+</section>
+
+<section class="row">
+  <div class="code"><strong>☁</strong><span>CLOUD</span></div>
+  <div class="body">
+    <h2>No Cloud Account</h2>
+    <p>Tintsnap does not require a developer-operated account or cloud synchronization service for its core functionality.</p>
+  </div>
+</section>
+
+<section class="row">
+  <div class="code"><strong>PERM</strong><span>ACCESS</span></div>
+  <div class="body">
+    <h2>Device Permissions</h2>
+    <p>Core gameplay does not require access to contacts, camera, microphone, precise location, messages, call history, photos, or personal documents.</p>
+  </div>
+</section>
+
+<section class="row">
+  <div class="code"><strong>AD</strong><span>ADVERTISING</span></div>
+  <div class="body">
+    <h2>No Third-Party Ads</h2>
+    <p>Tintsnap is designed as an ad-free game and does not require an advertising identifier for core gameplay.</p>
+  </div>
+</section>
+
+<section class="row">
+  <div class="code"><strong>TRK</strong><span>TRACKING</span></div>
+  <div class="body">
+    <h2>No Behavioral Profiling</h2>
+    <p>Tintsnap does not use reaction times, accuracy, wrong answers, streaks, or mode results to create advertising or cross-app behavioral profiles.</p>
+  </div>
+</section>
+
+<section class="row">
+  <div class="code"><strong>3P</strong><span>SHARING</span></div>
+  <div class="body">
+    <h2>Third-Party Sharing</h2>
+    <p>Tintsnap does not sell, rent, or trade local scores, reaction statistics, accessibility settings, or personal information to advertisers, data brokers, or unrelated third parties.</p>
+  </div>
+</section>
+
+<section class="row">
+  <div class="code"><strong>KIDS</strong><span>PRIVACY</span></div>
+  <div class="body">
+    <h2>Children's Privacy</h2>
+    <p>No personal information must be submitted to the developer in order to play Tintsnap.</p>
+  </div>
+</section>
+
+<section class="row">
+  <div class="code"><strong>DEL</strong><span>REMOVAL</span></div>
+  <div class="body">
+    <h2>Removing Local Data</h2>
+    <p>Locally stored Tintsnap information can generally be removed by clearing the application's storage or uninstalling the app.</p>
+  </div>
+</section>
+
+<section class="row">
+  <div class="code"><strong>UPD</strong><span>POLICY</span></div>
+  <div class="body">
+    <h2>Changes to This Privacy Policy</h2>
+    <p>This Privacy Policy may be updated if future versions of Tintsnap introduce new features or change how information is handled.</p>
+    <p><strong>Last updated:</strong> August 14, 2026</p>
+  </div>
+</section>
+
+<section class="row">
+  <div class="code"><strong>@</strong><span>CONTACT</span></div>
+  <div class="body">
+    <h2>Contact</h2>
+    <p>Questions about Tintsnap or this Privacy Policy may be sent to:</p>
+
+    <div class="contact">
+      <a href="mailto:thomaswu8hay@gmail.com">thomaswu8hay@gmail.com</a>
+    </div>
+  </div>
+</section>
+
+</div>
+
+<div class="end">
+  <strong>See it. Decide fast. Trust the first clean read.</strong>
+  <p>Tintsnap is designed around offline reaction gameplay with locally stored scores, accuracy, response speed, and accessibility preferences.</p>
+</div>
+
+</main>
+
+<footer>
+  <span>© 2026 Tintsnap. All rights reserved.</span>
+  <span>Color · Word · Decide · React · Offline</span>
+</footer>
+
+</div>
+</body>
+</html>
